@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Neha 👋
 
-<!--
-**Neha-Pradhan/Neha-Pradhan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Lead AI & ML Engineer with 14+ years of experience, specialising in 
+GenAI, NLP, and production ML systems. Currently building an open-source 
+GenAI portfolio while exploring new opportunities.
 
-Here are some ideas to get you started:
+Previously built production LLM agents and RAG pipelines at Mastercard 
+and Michelin.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔨 What I'm building
+
+🤖 [LangGraph Agent](https://github.com/Neha-Pradhan/langgraph-agent) — Agentic tool-calling pipeline with local LLM · LangGraph · Ollama
+
+📚 [GenAI Research Assistant](https://github.com/Neha-Pradhan/genai-research-assistant) — Agentic RAG for querying research papers · LangGraph · ChromaDB · Streamlit
+
+📊 [GenAI Agent Evaluation](https://github.com/Neha-Pradhan/genai-agent-evaluation) — Agent-agnostic eval framework · RAGAS · LangSmith
+
+## 🛠 Tech Stack
+
+**GenAI & Agents:** LangGraph · LangChain · RAG · FAISS · ChromaDB · LangSmith · Prompt Engineering
+
+**ML & NLP:** PyTorch · Scikit-learn · XGBoost · BERT · Transformers · MLflow
+
+**Cloud & MLOps:** Azure ML · Azure AI Foundry · Databricks · Snowflake · CI/CD
+
+**Languages:** Python · SQL
+
+## 📬 Let's connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Neha_Pradhan-blue)](https://www.linkedin.com/in/pradhan-neha)
+
+---
+*Open to Lead and Principal GenAI / AI Engineer roles*
